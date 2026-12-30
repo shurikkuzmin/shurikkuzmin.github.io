@@ -4,43 +4,26 @@ title: Python Programming
 permalink: /programming/
 ---
 
-## Videos
+## Entry-level exercises
 
-### Intro
-1. [Setting up the Python environment with Anaconda and Pygame]( https://www.youtube.com/watch?v=4NH6UitQrtk )
-2. [Spyder, Interactive Python (ipython), "Hello, world!" example]( https://youtu.be/9-atTbLDQQ8 )
-3. [Variables, Types of Variables and their conversion]( https://youtu.be/sQZixy3oKmQ )
-4. [If statements (else, elif). Input from the keyboard. Example of age ranging]( https://youtu.be/VVsHdVArxbo )
-5. [Loops: for and while. Example of power of 2 numbers from 1 to 10]( https://youtu.be/FXcdv4X0Yqk )
-6. Arrays/Dictionaries
-7. Intro to pygame 
-8. Reading files
+1. [Guess the number](https://github.com/shurikkuzmin/ProgrammingCourse2024/blob/main/guess_number.py)
+2. [Rock, paper, scissors](https://github.com/shurikkuzmin/ProgrammingCourse2020/blob/master/rock_scissors_paper.py)
+3. [Caesar cipher](https://github.com/shurikkuzmin/ProgrammingCourse2021/blob/main/ceasar_cipher.py)
+4. [Calendar](https://github.com/shurikkuzmin/ProgrammingCourse2021/blob/main/calendar.py)
+5. [Hangman](https://github.com/shurikkuzmin/ProgrammingCourse2024/blob/main/hangman.py)
+6. [Fractals](https://github.com/shurikkuzmin/Fractals)
 
-### Entry level exercises
-1. Guess the number
-2. Rock, scissors and paper
-3. Fibonacci series
-4. Ceasar cypher and decoding it
-5. Chinese calendar
-6. Hangman
-7. Palindrom check
-8. [Fractals](https://github.com/shurikkuzmin/Fractals)
+## Games and applications
 
-### More difficult projects
-1. Tiles
-2. [Snake](https://github.com/shurikkuzmin/Snake)
-3. Tetris
-4. [Flappy Bird](https://github.com/shurikkuzmin/FlappyBird)
-5. [Battleship](https://github.com/shurikkuzmin/Battleship)
-6. Calculator
-7. Chat bot
-8. Chess
-9. Chat app
-10. Ping-pong
-11. [Angry Birds](https://github.com/shurikkuzmin/AngryBirds)
+1. [Snake](https://github.com/shurikkuzmin/Snake)
+2. [Flappy Bird](https://github.com/shurikkuzmin/FlappyBird)
+3. [Battleship](https://github.com/shurikkuzmin/Battleship)
+4. [Chess](https://github.com/shurikkuzmin/Chess)
+5. [Chat app](https://github.com/shurikkuzmin/SimpleChat)
+6. [Angry Birds](https://github.com/shurikkuzmin/AngryBirds)
 
-## Source Code
-### Larger Pygame Python Projects
+## Larger Pygame projects
+
 1. [Tetris](https://github.com/shurikkuzmin/Tetris)
 2. [Pusher](https://github.com/shurikkuzmin/Pusher)
 3. [Ray Tracing with Distance Function](https://github.com/shurikkuzmin/RayTracingDistance)
