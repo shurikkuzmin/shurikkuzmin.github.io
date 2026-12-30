@@ -35,6 +35,3 @@ Also, there are some interesting projects that available on [**Github**](https:/
 ### Numerical Methods Examples
 1. [Finite Volume Method](https://github.com/shurikkuzmin/FiniteVolumeADE) 
 2. [Finite Element Method](https://github.com/shurikkuzmin/FiniteElementADE)
-
-### Miscellaneous
-1. Maps: [Source](https://github.com/shurikkuzmin/Maps), [Live Demo](http://shurikkuzmin.pythonanywhere.com/)
