@@ -1,10 +1,13 @@
 ---
 layout: page
 title: About
-permalink: /about/
+permalink: /
+redirect_from: /about/
 ---
 
 My name is Alex Kuzmin.
+
+[Research]({% link research.markdown %}) · [GitHub](https://github.com/shurikkuzmin/) · [Python Programming]({% link programming.markdown %})
 
 Currently I’m working as a **Turbomachinery Team Lead** at **Maya Heat Transfer Technologies** located in Montreal. I help largest gas-turbine and aircraft manufacturers to simulate their beautiful machinery. We create one of the world best thermal solvers, and it's a pleasure for me to be a part of this. Previously I was a PostDoctoral fellow at the University of Alberta working on the [**Lattice Boltzmann Method**]({% link research.markdown %}) (wrote a book and a few papers). As well I was doing some consulting projects, mainly simulations of liquid-liquid-solid systems for Fortune 500 companies. 
 
